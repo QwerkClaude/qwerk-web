@@ -128,7 +128,7 @@ ${NAV}
           <div>
             <span class="label">Producto relacionado</span>
             <h3>${htmlEsc(g.product.name)}</h3>
-            <p>Consulta la ficha completa con usos, diluciones y presentaciones, o pide tu cotización por WhatsApp.</p>
+            <p>${htmlEsc(c.productCallout ?? 'Consulta la ficha completa con usos, diluciones y presentaciones, o pide tu cotización por WhatsApp.')}</p>
           </div>
           <div class="product-callout-actions">
             <a href="${g.product.href}" class="btn btn-green" data-ev="view_product_details" data-ev-product="${htmlEsc(g.product.name)}">Ver ficha del producto</a>
