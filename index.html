@@ -77,17 +77,11 @@
       ],
       "hasShippingService": {
         "@type": "ShippingService",
-        "@id": "https://qwerk.mx/politica-de-envios-y-devoluciones/#envios-nacionales",
-        "name": "Envíos nacionales cotizados por separado",
-        "description": "El costo y el plazo se confirman según la paquetería que elija el cliente.",
+        "@id": "https://qwerk.mx/politica-de-envios-y-devoluciones/#entrega-local",
+        "name": "Entrega local en Puerto Vallarta y Bahía de Banderas",
+        "description": "Solo entregamos en Puerto Vallarta y Bahía de Banderas. Antes de confirmar la ruta, revisamos tu ubicación, el pedido, la viabilidad y la disponibilidad.",
         "fulfillmentType": "https://schema.org/FulfillmentTypeDelivery",
-        "shippingConditions": {
-          "@type": "ShippingConditions",
-          "shippingDestination": {
-            "@type": "DefinedRegion",
-            "addressCountry": "MX"
-          }
-        }
+        "areaServed": ["Puerto Vallarta", "Bahía de Banderas"]
       },
       "hasMerchantReturnPolicy": {
         "@type": "MerchantReturnPolicy",
@@ -151,14 +145,6 @@
         {
           "@type": "Place",
           "name": "Bahía de Banderas"
-        },
-        {
-          "@type": "State",
-          "name": "Jalisco"
-        },
-        {
-          "@type": "State",
-          "name": "Nayarit"
         }
       ],
       "contactPoint": {
@@ -167,7 +153,7 @@
         "telephone": "+523222202407",
         "email": "contacto@qwerk.mx",
         "areaServed": [
-          "MX"
+          "Puerto Vallarta", "Bahía de Banderas"
         ],
         "availableLanguage": "Spanish"
       }
@@ -225,7 +211,7 @@
       "name": "¿Entregan en Puerto Vallarta?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sí. Hacemos entrega local en Puerto Vallarta, Jalisco y zonas cercanas."
+        "text": "Sí. Solo entregamos en Puerto Vallarta y Bahía de Banderas. Antes de confirmar la ruta, revisamos tu ubicación, el pedido, la viabilidad y la disponibilidad."
       }
     },
     {
@@ -233,7 +219,7 @@
       "name": "¿Entregan en Bahía de Banderas?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sí. Tenemos base en Tondoroque, Bahía de Banderas, Nayarit, y entregamos en toda la zona. También enviamos al resto de la República Mexicana."
+        "text": "Sí. Tenemos base en Tondoroque, Bahía de Banderas, Nayarit. Solo entregamos en Puerto Vallarta y Bahía de Banderas. Antes de confirmar la ruta, revisamos tu ubicación, el pedido, la viabilidad y la disponibilidad."
       }
     },
     {
@@ -570,7 +556,7 @@
         <div class="trust-item"><span class="trust-check">✓</span><div><strong>Continuidad para tu operación</strong><p>Buscamos mantener productos, asesoría y disponibilidad para que tu proceso no dependa de improvisaciones.</p></div></div>
         <div class="trust-item"><span class="trust-check">✓</span><div><strong>Recomendaciones de uso y dilución</strong><p>Te decimos la dilución y el proceso adecuados para tu caso.</p></div></div>
         <div class="trust-item"><span class="trust-check">✓</span><div><strong>Presentaciones por volumen</strong><p>Desde 1 L hasta 20 L / 19 kg para controlar tu costo por servicio.</p></div></div>
-        <div class="trust-item"><span class="trust-check">✓</span><div><strong>Entrega y envío</strong><p>Entrega local en Puerto Vallarta y Bahía de Banderas; envíos a toda la República.</p></div></div>
+        <div class="trust-item"><span class="trust-check">✓</span><div><strong>Entrega local</strong><p>Solo en Puerto Vallarta y Bahía de Banderas, previa confirmación de ruta.</p></div></div>
         <div class="trust-item"><span class="trust-check">✓</span><div><strong>Información técnica accesible</strong><p>Fichas, diluciones y usos publicados en el sitio, no escondidos en un PDF.</p></div></div>
         <div class="trust-item"><span class="trust-check">✓</span><div><strong>Envases retornables</strong><p>Los bidones de 20 L son retornables: bajas tu costo por litro y generas menos plástico.</p></div></div>
       </div>
@@ -608,7 +594,7 @@
     <div class="container">
       <span class="label label-light">Zonas de entrega</span>
       <h2 class="light">Puerto Vallarta y Bahía de Banderas</h2>
-      <p class="section-intro" style="color:rgba(255,255,255,0.55)">Entrega local para lavanderías, autolavados y negocios en la zona. También enviamos a toda la República.</p>
+      <p class="section-intro" style="color:rgba(255,255,255,0.55)">Todas nuestras líneas se entregan exclusivamente en estas dos zonas, previa confirmación de ruta.</p>
       <!-- Enlaces internos por ciudad/producto: ocultos a la vista pero presentes en el HTML
            para buscadores y motores de IA (rastreo/indexación). No se muestran al visitante. -->
       <ul class="zonas-links" hidden>
@@ -643,7 +629,7 @@
         <div class="step">
           <div class="step-num">3</div>
           <h3>Te lo llevamos</h3>
-          <p>Hacemos entregas en Puerto Vallarta y Bahía de Banderas. La entrega puede ser gratuita si el pedido se incorpora a la ruta programada de la zona, previa revisión de ubicación, pedido y viabilidad. Para el resto de México cotizamos el envío por separado.</p>
+          <p>Solo entregamos en Puerto Vallarta y Bahía de Banderas. La entrega puede ser gratuita si el pedido se incorpora a la ruta programada de la zona, previa revisión de ubicación, pedido, viabilidad y disponibilidad.</p>
         </div>
       </div>
       <a href="https://wa.me/523222202407" target="_blank" rel="noopener" class="btn btn-white" style="margin-top:2.5rem;display:inline-block">Escribir por WhatsApp</a>
@@ -687,12 +673,12 @@
 
         <details class="faq-item">
           <summary>¿Entregan en Puerto Vallarta?</summary>
-          <p>Sí. Hacemos entrega local en Puerto Vallarta, Jalisco y zonas cercanas.</p>
+          <p>Sí. Solo entregamos en Puerto Vallarta y Bahía de Banderas. Antes de confirmar la ruta, revisamos tu ubicación, el pedido, la viabilidad y la disponibilidad.</p>
         </details>
 
         <details class="faq-item">
           <summary>¿Entregan en Bahía de Banderas?</summary>
-          <p>Sí. Tenemos base en Tondoroque, Bahía de Banderas, Nayarit, y entregamos en toda la zona. También enviamos al resto de la República Mexicana.</p>
+          <p>Sí. Tenemos base en Tondoroque, Bahía de Banderas, Nayarit. Solo entregamos en Puerto Vallarta y Bahía de Banderas. Antes de confirmar la ruta, revisamos tu ubicación, el pedido, la viabilidad y la disponibilidad.</p>
         </details>
 
         <details class="faq-item">

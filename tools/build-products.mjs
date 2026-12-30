@@ -25,7 +25,7 @@ const SITE = 'https://qwerk.mx';
 const PHONE = '523222202407';
 const TODAY = '2026-08-09';
 const POLICY_URL = `${SITE}/politica-de-envios-y-devoluciones/`;
-const SHIPPING_POLICY_ID = `${POLICY_URL}#envios-nacionales`;
+const SHIPPING_POLICY_ID = `${POLICY_URL}#entrega-local`;
 const FORMULATION_PROPERTIES = [
   {
     '@type': 'PropertyValue',
