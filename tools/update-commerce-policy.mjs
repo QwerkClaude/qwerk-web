@@ -5,7 +5,7 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = join(fileURLToPath(new URL('..', import.meta.url)));
 const POLICY_URL = 'https://qwerk.mx/politica-de-envios-y-devoluciones/';
-const SHIPPING_POLICY_ID = `${POLICY_URL}#envios-nacionales`;
+const SHIPPING_POLICY_ID = `${POLICY_URL}#entrega-local`;
 const PRODUCT_FILES = [
   'automotriz/abrillantador-hidrofobico-llantas/index.html',
   'automotriz/abrillantador-llantas/index.html',
